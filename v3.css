@@ -1,0 +1,18 @@
+:root{--line:#d5d9ea}
+body{background:var(--bg-color);color:var(--text-main);font:18px/1.6 'Source Sans 3',sans-serif}
+header{box-shadow:none;background:var(--bg-color)}
+.brand-name{font-size:22px;color:var(--text-main)}
+.school-logo-img{border:0;border-radius:6px;object-fit:contain}
+nav a,nav a.active{color:var(--text-main);font-weight:400}
+nav a.active{text-decoration:underline;text-decoration-color:#e3b94f;text-decoration-thickness:3px;text-underline-offset:8px}
+.hero{background:#1d2680!important;min-height:0;height:auto;padding:64px 24px;border:0;border-bottom:4px solid #e3b94f;text-align:left;display:block}
+.hero>*{max-width:1072px;margin-left:auto;margin-right:auto;text-shadow:none}
+.hero h1{color:#fff;font-size:clamp(36px,5vw,56px)}
+.hero-subtitle{color:#f2cd6b;text-transform:none;letter-spacing:0;font-size:18px}
+.subject-card,.sport-card,.info-box,.download-item,.announcement-card,.content-section{
+  background:transparent!important;border:0!important;border-top:1px solid var(--border-color)!important;border-radius:0!important;box-shadow:none!important;transform:none!important}
+.subject-card,.sport-card,.info-box,.download-item,.announcement-card{padding-left:0;padding-right:0}
+.gallery-item{border-radius:4px;box-shadow:none;background:var(--card-bg)}
+.submit-btn,.dl-btn{background:#1d2680;color:#fff;border-radius:4px}
+footer{background:#10164d;color:#fff;border-top:4px solid #e3b94f}
+footer h4,footer p,footer strong,footer a,.footer-bottom{color:#fff}

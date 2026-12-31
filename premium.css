@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600&display=swap');
+
+/* Light theme */
+body.light-mode, html[data-home] body:not(.dark-mode) {
+  --bg-color:#f5f7fc; --footer-bg:#e9edf8; --card-bg:#fff; --text-main:#111a3a;
+  --text-muted:#46507a; --accent-cyan:#1d2fa8; --border-color:#d8def0; --gold:#b8860b;
+}
+/* Dark theme */
+body.dark-mode, html:not([data-home]) body:not(.light-mode) {
+  --bg-color:#080d24; --footer-bg:#0c1334; --card-bg:#111a42; --text-main:#f4f6ff;
+  --text-muted:#bcc5e8; --accent-cyan:#93a8ff; --border-color:#243066; --gold:#e3b94f;
+}
+
+body { font-family:'Source Sans 3','Segoe UI',sans-serif; font-size:1.05rem; }
+h1,h2,h3,.brand-name { font-family:'Fraunces',Georgia,serif; letter-spacing:0; }
+header { border-bottom:1px solid var(--border-color); box-shadow:0 4px 18px rgba(5,10,40,.08); }
+.brand-name { text-transform:none; }
+.school-logo-img { background:#fff; border-color:var(--gold); }
+.hero { border-bottom:3px solid var(--gold); }
+.hero h1 { font-size:clamp(2.2rem,5vw,3.6rem); line-height:1.15; }
+.hero-subtitle { color:#f2cd6b; }
+.hero-btn { background:#e3b94f; border-color:#e3b94f; color:#111a3a; border-radius:6px; }
+
+/* Calm cards instead of bright gradients */
+.gradient-sunrise,.gradient-teal,.gradient-berry,.gradient-sunset {
+  background:var(--card-bg); border:1px solid var(--border-color); border-top:3px solid var(--gold);
+}
+[class*="gradient-"] h2,[class*="gradient-"] h3,[class*="gradient-"] h4 { color:var(--text-main); text-shadow:none; }
+[class*="gradient-"] p,[class*="gradient-"] li,[class*="gradient-"] span,[class*="gradient-"] label { color:var(--text-muted); text-shadow:none; }
+.content-section,.info-card,.subject-card,.sport-card,.info-box,.download-item,.announcement-card,.gallery-item {
+  border-radius:10px; box-shadow:0 10px 30px rgba(5,10,40,.08);
+}
+.section-title,.gallery-section h2 { color:var(--text-main); }
+.ticker-label,.submit-btn,.dl-btn { background:#1d2fa8; color:#fff; border-color:#1d2fa8; }
+[class*="gradient-"] .dl-btn { color:#fff; }
+.footer-col h4 { color:var(--gold); }
+footer { border-top-color:var(--gold); }
+a:focus-visible,button:focus-visible { outline:3px solid var(--gold); outline-offset:2px; }
+
+
+
+/* Announcement cards */
+.announcement-card { background:var(--card-bg); border:1px solid var(--border-color); border-left:4px solid var(--gold); }
+.announcement-card:hover { box-shadow:0 10px 30px rgba(5,10,40,.15); }
+.announcement-card .date { color:var(--gold); text-shadow:none; }
+.announcement-card h3 { color:var(--text-main); text-shadow:none; }
+.announcement-card p { color:var(--text-muted); text-shadow:none; }
