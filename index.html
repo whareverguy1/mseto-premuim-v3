@@ -20,10 +20,11 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);b
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pics img{width:100%;aspect-ratio:3/2;object-fit:cover}
 footer{background:#10164d;color:#fff;border-top:4px solid #e3b94f;padding:48px 0 24px}.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}iframe{width:100%;height:220px;border:0}
 @media(max-width:820px){.hero,.row{grid-template-columns:1fr}.hero>div{padding:40px 24px}#menu{display:block}nav{display:none;width:100%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.pics{grid-template-columns:1fr}}
+header{padding:18px 5%}.brand{font-size:27px;gap:18px}nav{font-size:17px}nav a.on{text-decoration:underline;text-decoration-color:#e3b94f;text-decoration-thickness:4px;text-underline-offset:10px}@media(max-width:820px){.brand{font-size:21px;gap:12px}}
 </style>
 <script>if(!localStorage.getItem('theme'))localStorage.setItem('theme','light');if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark')</script></head><body>
-<header class="wrap"><a class="brand" href="index.html"><img src="logo.jpg" alt="Mseto Junior School crest">Mseto Junior School</a>
-<button id="menu" type="button">Menu</button><nav><a href="academics.html">Academics</a><a href="sports.html">Sports &amp; Clubs</a><a href="admissions.html">Admissions</a><a href="downloads.html">Downloads</a><a href="announcements.html">Announcements</a><a href="gallery.html">Gallery</a><button id="theme" type="button"></button></nav></header>
+<header><a class="brand" href="index.html"><img src="logo.jpg" alt="Mseto Junior School crest">Mseto Junior School</a>
+<button id="menu" type="button">Menu</button><nav><a class="on" href="index.html">Home</a><a href="academics.html">Academics</a><a href="sports.html">Sports &amp; Clubs</a><a href="admissions.html">Admissions</a><a href="downloads.html">Downloads</a><a href="announcements.html">Announcements</a><a href="gallery.html">Gallery</a><button id="theme" type="button"></button></nav></header>
 <div class="notice">Admissions for the new academic year are now open! Contact us at +254 735 411906 or visit our office for inquiries. Welcome back to school!</div>
 <div class="hero"><div><h1>Learners today, leaders tomorrow</h1><a class="btn gold" href="admissions.html">Book a tour</a><a class="btn" href="admissions.html">Admissions</a></div><img src="IMG_20260619_092923.jpg" alt="Learners gathered in the school yard"></div>
 <section class="wrap"><p class="lead">Mseto Junior School provides a holistic, rigorous curriculum designed to challenge young minds while fostering moral character and creativity. Our dedicated educators ensure every child is supported in a safe, inspiring environment.</p></section>
@@ -33,6 +34,6 @@ footer{background:#10164d;color:#fff;border-top:4px solid #e3b94f;padding:48px 0
 <footer><div class="wrap"><div class="foot"><div><h3>Mseto Junior School</h3><p>Learners Today, Leaders Tomorrow. Providing holistic education and inspiring young minds to achieve excellence.</p></div>
 <div><h3>Contact</h3><p>Phone: <a href="tel:+254735411906">+254 735 411906</a><br>Email: <a href="mailto:msetojuniorsch@gmail.com">msetojuniorsch@gmail.com</a><br>Hours: 8:00 AM - 5:00 PM</p></div>
 <div><h3>Find us</h3><iframe title="Map to Mseto Junior School" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.810556018979!2d36.69922707365183!3d-1.2878037986999487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1bfa31c4c5db%3A0x4c2eeb37e1456ea!2sMseto%20Junior%20school.!5e0!3m2!1sen!2ske!4v1787315048891!5m2!1sen!2ske"></iframe></div></div><p>© 2026 Mseto Junior School. All rights reserved.</p></div></footer>
-<script>const t=document.getElementById('theme'),r=document.documentElement,label=()=>t.textContent=r.classList.contains('dark')?'Light mode':'Dark mode';label();
+<script>const t=document.getElementById('theme'),r=document.documentElement,label=()=>t.textContent=r.classList.contains('dark')?'Light':'Dark';label();
 t.onclick=()=>{localStorage.setItem('theme',r.classList.toggle('dark')?'dark':'light');label()};
 document.getElementById('menu').onclick=()=>document.querySelector('nav').classList.toggle('open')</script></body></html>
